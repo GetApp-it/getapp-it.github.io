@@ -28,10 +28,9 @@
 ::selection {
   color: #ff00cc;
 }
-
 html {
   min-height: 100%;
-  cursor: url(/img/cursor-pointer.cur),auto;
+  cursor: url(/img/cursor-normal.cur) 10 10,auto;
 }
 body {
   height: 100%;
@@ -56,6 +55,23 @@ h5,
 h6 {
   font-weight: 600;
 }
+.page-content {
+  max-width: 28rem;
+  margin-left: 24vw !important;
+}
+@media (max-width: calc(28rem + 44vw)) {
+  .page-content {
+    margin-left: auto !important;
+  }
+}
+@media (max-width: 32rem) {
+  .page-content {
+    max-width: 100%;
+    margin-left: auto !important;
+    padding-right: 2rem;
+    padding-left: 2rem;
+  }
+}
 .link-card {
   display: block;
   margin-bottom: 2rem;
@@ -64,7 +80,7 @@ h6 {
   transition: all 300ms;
 }
 .link-card:hover {
-  cursor: url(/img/cursor-hand.cur),auto;
+  cursor: url(/img/cursor-link.cur) 10 10,auto;
   background: transparent;
   opacity: 1;
   filter: drop-shadow(0 0.2rem 0.5rem #ddd);
@@ -82,22 +98,12 @@ h6 {
     filter: grayscale(0);
   }
 }
-
-.page-content {
-  max-width: 42rem;
-}
-@media (max-width: 26rem) {
-  .page-content {
-    padding-right: 1rem;
-    padding-left: 1rem;
-  }
-}
 .avatar-stack {
   gap: 0;
   margin-bottom: 1.5rem;
 }
 .community-avatar {
-  cursor: url(/img/cursor-hand.cur),auto;
+  cursor: url(/img/cursor-link.cur) 10 10,auto;
   width: 4rem;
   height: 4rem;
   overflow: hidden;
